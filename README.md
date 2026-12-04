@@ -23,6 +23,8 @@ without the context falling apart.
 Out of the box it's a blunt advisor that tells you what's wrong with your business plan, your code or your
 pitch, without flattery or hedging. It runs on your machine.
 
+If porthole is useful to you, please [star the repository](https://github.com/marginsystems/porthole): it helps other developers find it.
+
 ## Why this exists
 
 Quantized local models run on a laptop, but they degrade quickly once the prompt gets long. Every agent step
